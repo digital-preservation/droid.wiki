@@ -8,11 +8,13 @@ This details the steps required to release DROID.
 3. Get the latest PRONOM Containers Signature file (e.g. container-signature-20120829.xml) and replace the existing Containers Signature file in _droid-container/src/main/resources_
 
 4. Ensure that the SCM sections of the pom.xml files use the SSH URIs and not the HTTPS URIs. e.g. 
-`<scm>
-  <connection>scm:git:git@github.com:digital-preservation/droid.git</connection>
-  <developerConnection>scm:git:git@github.com:digital-preservation/droid.git</developerConnection>
-  <url>scm:git:git@github.com:digital-preservation/droid.git</url>
-</scm>`
+```xml
+<scm>
+ <connection>scm:git:git@github.com:digital-preservation/droid.git</connection>
+ <developerConnection>scm:git:git@github.com:digital-preservation/droid.git</developerConnection>
+ <url>scm:git:git@github.com:digital-preservation/droid.git</url>
+</scm>
+```
 
 5. _git commit -a && git push_
 
@@ -30,7 +32,8 @@ This details the steps required to release DROID.
 
 2. You then need to modify your Maven settings file (i.e. ~/.m2/settings.xml) to contain the following:
 
-`<settings>
+```xml
+<settings>
   ...
   <servers>
     <server>
@@ -45,7 +48,8 @@ This details the steps required to release DROID.
     </server>
   </servers>
   ...
-</settings>`
+</settings>
+```
 
 ## Releasing DROID
 
