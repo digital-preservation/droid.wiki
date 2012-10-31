@@ -55,11 +55,11 @@ This details the steps required to release DROID.
 
 1. Run _mvn release:prepare_. The options presented to you on the console should make sense, and if so you can go with all the defaults.
 
-1.1. If 1. does not go well, then run _mvn release:rollback_, and figure out what went wrong.
+  * If 1. does not go well, then run _mvn release:rollback_, and figure out what went wrong.
 
 2. Finally, run _mvn release:perform_
 
 3. Your release artifacts will now be in the appropriate _target_ folders and a copy will have been pushed to then Maven Central Staging repository.
 
 ## Publishing to Maven Central
-1. To release the artifacts to Maven Central from the staging repository, simply follow the instructions in section "8a. Release It" here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)
+1. To release the artifacts to Maven Central from the staging repository, simply follow the instructions in section _8a. Release It_, here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)
