@@ -4,3 +4,4 @@ While most of the documentation regarding the use of DROID is on the [README](ht
 
 ### [Releasing DROID](https://github.com/digital-preservation/droid/wiki/Releasing-DROID)
 ### [Create release note](https://github.com/digital-preservation/droid/wiki/Create-release-note)
+### [Definition of Done](https://github.com/digital-preservation/droid/wiki/Definition-of-Done)
