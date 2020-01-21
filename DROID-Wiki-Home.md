@@ -1,1 +1,5 @@
-Welcome to the DROID wiki!
+**Welcome to the DROID wiki!**
+
+While most of the documentation regarding the use of DROID is on the [README](https://github.com/digital-preservation/droid/blob/master/README.md), you will find here useful information for developers.
+
+### [Releasing DROID](https://github.com/digital-preservation/droid/wiki/Releasing-DROID)
