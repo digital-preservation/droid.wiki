@@ -1,7 +1,7 @@
 This details the steps required to release DROID.
 
 ## Updating DROID with the latest Signatures
-1. Get the latest PRONOM Signature file (e.g. DROID_SignatureFile_v65.xml) and replace the existing Siganture files in _droid-results/src/main/resources and droid-command-line/src/test/resources/signatures_
+1. Get the latest PRONOM Signature file (e.g. DROID_SignatureFile_v65.xml) and replace the existing Signature files in _droid-results/src/main/resources and droid-command-line/src/test/resources/signatures_
 
 2. Update the DROID tests 
 
