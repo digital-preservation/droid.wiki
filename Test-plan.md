@@ -1,3 +1,5 @@
 You will find below a spreadsheet with the full list of tests run before releasing Droid.
 
 [DROID test plan used on 6.4 - Google spreadsheet ](https://docs.google.com/spreadsheets/d/1LLGPDi2gG-UKqTZKDVsbo5LwXShXuO0mymuxxr3dIW4/edit?usp=sharing)
+
+[DROID test plan used on 6.5 - Google spreadsheet ](https://docs.google.com/spreadsheets/d/1I5wwlAZo5nKonf6xXt0kO7rZLQiqFpn711-4mbIlWlU/edit?usp=sharing)
