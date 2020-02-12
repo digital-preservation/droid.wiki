@@ -18,6 +18,54 @@ This details the steps required to release DROID.
 
 5. _git commit -a && git push_
 
+## Create release note / changelog
+here are the tool and configuration used to create the release note:
+
+https://github.com/spring-io/github-release-notes-generator
+
+application.yaml
+
+```
+releasenotes:
+  github:
+    organization: "digital-preservation"
+    repository: "droid"
+  sections:
+  - title: "Enhancements"
+    emoji: ":star:"
+    labels: ["enhancement"]
+  - title: "Bugs"
+    emoji: ":beetle:"
+    labels: ["bug"]
+  - title: "Security, Test"
+    emoji: ":computer:"
+    labels: ["security","test"]
+  - title: "Dependency updates"
+    emoji: ":arrow_up:"
+    labels: ["dependencies"]
+```
+
+command line to run on linux:
+
+```
+java -jar github-release-notes-generator.jar --spring.config.location=application.yaml 6.5 release-notes.md
+```
+
+A couple of useful linux shell commands to help with the editing (extract issues, PR, sort contributors) :
+
+```
+cat release-notes.md | grep -v "/pull/"
+cat release-notes.md | grep -v "/issues/"
+cat release-notes.md | grep "\[@" | sort
+```
+
+Please highlight in bold the most important features added to make the changelog easier to read.
+
+## Update Documentation
+Please add/update changelog in the following files:
+- `droid-binary/bin/ChangeLog`
+- `droid-help/src/main/resources/Web pages/Whats New.html`
+
 ## Building DROID
 
 1. Get a fresh copy of the GitHub repo: _git clone [git@github.com:digital-preservation/droid.git](git@github.com:digital-preservation/droid.git)_
