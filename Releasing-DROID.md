@@ -1,6 +1,14 @@
 This details the steps required to release DROID.
 
-## Updating DROID with the latest Signatures
+* [Update DROID with the latest Signatures](#Update-DROID-with-the-latest-Signatures)
+* [Create release note](#Create-release-note)
+* [Update Documentation](#Update-Documentation)
+* [Build DROID](#Build-DROID)
+* [Configure Maven to Release to Maven Central](#Configure-Maven-to-Release-to-Maven-Central)
+* [Release DROID](#Release-DROID)
+* [Publish to Maven Central](#Publish-to-Maven-Central)
+
+## Update DROID with the latest Signatures
 1. Get the latest PRONOM Signature file (e.g. DROID_SignatureFile_v65.xml) and replace the existing Signature files in _droid-results/src/main/resources and droid-command-line/src/test/resources/signatures_
 
 2. Update the DROID tests 
@@ -18,7 +26,7 @@ This details the steps required to release DROID.
 
 5. _git commit -a && git push_
 
-## Create release note / changelog
+## Create release note
 here are the tool and configuration used to create the release note:
 
 https://github.com/spring-io/github-release-notes-generator
@@ -66,7 +74,7 @@ Please add/update changelog in the following files:
 - `droid-binary/bin/ChangeLog`
 - `droid-help/src/main/resources/Web pages/Whats New.html`
 
-## Building DROID
+## Build DROID
 
 1. Get a fresh copy of the GitHub repo: _git clone [git@github.com:digital-preservation/droid.git](git@github.com:digital-preservation/droid.git)_
 
@@ -74,7 +82,7 @@ Please add/update changelog in the following files:
 
 3. mvn clean install
 
-## Configuring Maven to Release to Maven Central
+## Configure Maven to Release to Maven Central
 
 1. To publish to Maven Central you should follow steps 1 through 5 from here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
 
@@ -99,7 +107,7 @@ Please add/update changelog in the following files:
 </settings>
 ```
 
-## Releasing DROID
+## Release DROID
 
 1. Run _mvn release:prepare_. The options presented to you on the console should make sense, and if so you can go with all the defaults.
 
@@ -109,5 +117,5 @@ Please add/update changelog in the following files:
 
 3. Your release artifacts will now be in the appropriate _target_ folders and a copy will have been pushed to then Maven Central Staging repository.
 
-## Publishing to Maven Central
+## Publish to Maven Central
 1. To release the artifacts to Maven Central from the staging repository, simply follow the instructions in section _8a. Release It_, here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)
