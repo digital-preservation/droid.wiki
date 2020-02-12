@@ -31,7 +31,7 @@ command line to run on linux:
 java -jar github-release-notes-generator.jar --spring.config.location=application.yaml 6.5 release-notes.md
 ```
 
-A couple of useful linux shell commands to help with the editing (extract PR, issues, sort contributors) :
+A couple of useful linux shell commands to help with the editing (extract issues, PR, sort contributors) :
 
 ```
 cat release-notes.md | grep -v "/pull/"
