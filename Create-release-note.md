@@ -34,7 +34,7 @@ java -jar github-release-notes-generator.jar --spring.config.location=applicatio
 A couple of useful linux shell commands to help with the editing (extract PR, issues, sort contributors) :
 
 ```
-cat release-notes.md | grep -v "/pull/" | copy
+cat release-notes.md | grep -v "/pull/"
 cat release-notes.md | grep -v "/issues/"
 cat release-notes.md | grep "\[@" | sort
 ```
