@@ -70,9 +70,11 @@ cat release-notes.md | grep "\[@" | sort
 Please highlight in bold the most important features added to make the changelog easier to read.
 
 ## Update Documentation
-Please add/update changelog in the following files:
+1. Please add/update changelog in the following files:
 - `droid-binary/bin/ChangeLog`
 - `droid-help/src/main/resources/Web pages/Whats New.html`
+
+2. Run _mvn javadoc:javadoc_. Fix all raised issues.
 
 ## Build DROID
 
@@ -82,9 +84,16 @@ Please add/update changelog in the following files:
 
 3. mvn clean install
 
+The build might take some time (like 1h30) while running the dependency check as mentioned [there](https://github.com/jeremylong/DependencyCheck/issues/26). Just be patient. 
+
 ## Configure Maven to Release to Maven Central
 
 1. To publish to Maven Central you should follow steps 1 through 5 from here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
+
+You will have to
+- create a JIRA account with your nationalarchives email address if you have
+- create a ticket to request access to nationalarchives repository (like I did [here](https://issues.sonatype.org/browse/OSSRH-57149))
+- create a gpg key if you don't have one already (see [https://central.sonatype.org/pages/working-with-pgp-signatures.html](https://central.sonatype.org/pages/working-with-pgp-signatures.html)). The associated password will be requested when performing the release with maven.
 
 2. You then need to modify your Maven settings file (i.e. ~/.m2/settings.xml) to contain the following:
 
@@ -111,7 +120,7 @@ Please add/update changelog in the following files:
 
 1. Run _mvn release:prepare_. The options presented to you on the console should make sense, and if so you can go with all the defaults.
 
-  * If 1. does not go well, then run _mvn release:rollback_, and figure out what went wrong.
+  * If 1. does not go well, then run _mvn release:rollback_, figure out what went wrong, start a new PR branch, and please allow me to share with you all my compassion (been there).
 
 2. Finally, run _mvn release:perform_
 
