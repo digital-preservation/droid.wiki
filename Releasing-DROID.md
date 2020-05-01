@@ -88,14 +88,23 @@ The build might take some time (like 1h30) while running the dependency check as
 
 ## Configure Maven to Release to Maven Central
 
-1. To publish to Maven Central you should follow steps 1 through 5 from here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
+### Setup account on Maven Central
+To publish to Maven Central you should follow steps 1 through 5 from here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
 
 You will have to
 - create a JIRA account with your nationalarchives email address if you have
 - create a ticket to request access to nationalarchives repository (like I did [here](https://issues.sonatype.org/browse/OSSRH-57149))
-- create a gpg key if you don't have one already (see [https://central.sonatype.org/pages/working-with-pgp-signatures.html](https://central.sonatype.org/pages/working-with-pgp-signatures.html)). The associated password will be requested when performing the release with maven.
+- get a colleague who is already registered to confirm your request on the JIRA ticket
 
-2. You then need to modify your Maven settings file (i.e. ~/.m2/settings.xml) to contain the following:
+### Setup GPG key
+to create a gpg key if you don't have one already, see [https://central.sonatype.org/pages/working-with-pgp-signatures.html](https://central.sonatype.org/pages/working-with-pgp-signatures.html). The associated password will be requested when performing the release with maven.
+- generate the key `gpg --gen-key`
+- get your key id `gpg --list-keys`
+- retrieve public key `gpg --export -a $keyid`
+- copy paste public key on web interface of key server: the "Submit a Key" button on [https://keyserver.ubuntu.com](https://keyserver.ubuntu.com) (I had no success doing it through CLI even after waiting a couple of hours, as I was told: "The public key servers are regularly overloaded and it can take a long time for the keys you publish to propagate")
+
+### Update Maven settings file
+You then need to modify your Maven settings file (i.e. ~/.m2/settings.xml) to contain the following:
 
 ```xml
 <settings>
