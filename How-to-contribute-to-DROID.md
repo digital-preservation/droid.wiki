@@ -1,12 +1,13 @@
-# Prioritisation 
+# Organisation 
 At the time of writing 10/06/2020, 
 - github issues are prioritized in a [spreadsheet](https://docs.google.com/spreadsheets/d/1IhMbY4zQt7tlZcCnkL6JHkZr6u4dtQn9BDt7GtL4nhA/edit#gid=0), 
 and are labelled on what our priorities are for the upcoming future ( [HIGH](https://github.com/digital-preservation/droid/labels/HIGH) / [MEDIUM](https://github.com/digital-preservation/droid/labels/MED) / [LOW](https://github.com/digital-preservation/droid/labels/LOW) )
-Please leave to the developers from The National Archives those labelled as [to-be-done-by-tna](https://github.com/digital-preservation/droid/labels/to-be-done-by-tna).
 
-If you want to start with something simple, not too technical, please consider [easy-task](https://github.com/digital-preservation/droid/labels/easy-task) labelled tasks. Some of them might be easy technically, but require a large amount of work, feel free to contribute even partially, any help is greatly appreciated.
+- Please leave to the developers from The National Archives those labelled as [to-be-done-by-tna](https://github.com/digital-preservation/droid/labels/to-be-done-by-tna).
 
-Please avoid taking tasks already assigned, or ask first how you can help if you want, to avoid duplicating any existing work.
+- If you want to start with something simple, not too technical, please consider [easy-task](https://github.com/digital-preservation/droid/labels/easy-task) labelled tasks. Some of them might be easy technically, but require a large amount of work, feel free to contribute even partially, any help is greatly appreciated.
+
+- Please avoid taking tasks already assigned, or ask first how you can help if you want, to avoid duplicating any existing work.
 
 - We organise our work in [GitHub Kanban board](https://github.com/digital-preservation/droid/projects)
 
