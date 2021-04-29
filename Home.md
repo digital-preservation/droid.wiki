@@ -7,4 +7,4 @@ While most of the documentation regarding the use of DROID is on the [README](ht
 
 For historical reference, [DROID 6.0 Technical Documentation](files/DROID_6_Technical_Documentation.doc) has been made available. Note that there will be considerable drift between this documentation and the current DROID version (6.5 at the time of writing), however this document may be of use for developers working with DROID and researchers working with container signatures.
 
-(files/DROID_6_Technical_Documentation.doc)
+[Download DROID 6.0 Technical Documentation here](files/DROID_6_Technical_Documentation.doc)
