@@ -80,7 +80,7 @@ Please highlight in bold the most important features added to make the changelog
 
 1. Get a fresh copy of the GitHub repo: _git clone [git@github.com:digital-preservation/droid.git](git@github.com:digital-preservation/droid.git)_
 
-2. Clean out any forward dependencies: _rm -rf ~/.m2/repository/uk/gov/nationalarchives_
+2. Clean out any forward dependencies from maven repo: _rm -rf ~/.m2/repository/uk/gov/nationalarchives_
 
 3. mvn clean install
 
@@ -94,7 +94,7 @@ To publish to Maven Central you should follow steps 1 through 5 from here: [http
 You will have to
 - create a JIRA account with your nationalarchives email address if you have
 - create a ticket to request access to nationalarchives repository (like I did [here](https://issues.sonatype.org/browse/OSSRH-57149))
-- get a colleague who is already registered to confirm your request on the JIRA ticket
+- get a colleague who is already registered to confirm your request on the JIRA ticket, if this is not done within 5 days, the ticket is automatically closed
 
 ### Setup GPG key
 to create a gpg key if you don't have one already, see [https://central.sonatype.org/pages/working-with-pgp-signatures.html](https://central.sonatype.org/pages/working-with-pgp-signatures.html). The associated password will be requested when performing the release with maven.
