@@ -1,8 +1,8 @@
 ## DROID INTERNAL API
 
-DROID [Internal] API is a simple way of embedding DROID's file format identification capability into your own application. 
+NOTE: **This API is released for internal consumption** and it may change as we release newer versions of DROID. Future releases of this API are not guaranteed to be backwards compatible.
 
-NOTE: This API is released for internal consumption and it may change as we release newer versions of DROID. Future releases of this API are not guaranteed to be backwards compatible.
+DROID [Internal] API is a simple way of embedding DROID's file format identification capability into your own application. 
 
 To use the DROID internal API, add the `droid-api` module to your project. 
 
