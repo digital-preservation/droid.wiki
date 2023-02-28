@@ -20,7 +20,7 @@ For Maven, this can be done by including the following snippet into `pom.xml`:
 ```
  
 ### Steps
-Droid has a class called `DroidAPI` which is used to run the file format identification  using Droid. the result of the identification can be one or more format identifiers (PUIDs). The result of the identification is returned using a class called `ApiResult`.
+DROID has a class called `DroidAPI` which is used to run the file format identification using DROID. The result of the identification can be one or more format identifiers (PUIDs). The result of the identification is returned using a class called `ApiResult`.
 Before we run the identification, we need to include these in our code 
 
 ```java
@@ -36,7 +36,7 @@ DroidAPI api = DroidAPI.getInstance(
             Paths.get("/home/signatures/container/container-signature-20221102.xml")
         );
 ```
-Once we have the instance of `DroidAPI`, we can submit our file that needs to be identified. This cane be done using the `submit` method on the API. This method returns a List of `ApiResult`
+Once we have the instance of `DroidAPI`, we can submit our file that needs to be identified. This can be done using the `submit` method on the API. This method returns a List of `ApiResult`
 
 ```java
 List<ApiResult> results = api.submit(Paths.get("/home/files/for/identification/northern_lights.pdf"));
