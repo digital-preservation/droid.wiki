@@ -7,6 +7,7 @@ This details the steps required to release DROID.
 * [Configure Maven to Release to Maven Central](#Configure-Maven-to-Release-to-Maven-Central)
 * [Release DROID](#Release-DROID)
 * [Publish to Maven Central](#Publish-to-Maven-Central)
+* [Update the github website](#Update-the-github-website)
 
 ## Update DROID with the latest Signatures
 1. Get the latest PRONOM Signature file (e.g. DROID_SignatureFile_v65.xml) and replace the existing Signature files in _droid-results/src/main/resources and droid-command-line/src/test/resources/signatures_
