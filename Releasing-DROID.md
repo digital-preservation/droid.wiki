@@ -137,3 +137,6 @@ You then need to modify your Maven settings file (i.e. ~/.m2/settings.xml) to co
 
 ## Publish to Maven Central
 1. To release the artifacts to Maven Central from the staging repository, simply follow the instructions in section _8a. Release It_, here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)
+
+## Update the github website 
+1. The [github website](http://digital-preservation.github.io/droid/) is created from the contents of a branch called `gh-pages`. Once a new release has taken place, this branch should be updated to reflect the latest changes so that the github website is kept up to date.
