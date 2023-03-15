@@ -11,6 +11,11 @@ and are labelled on what our priorities are for the upcoming future ( [HIGH](htt
 
 - We organise our work in [GitHub Kanban board](https://github.com/digital-preservation/droid/projects)
 
+# Implementation
+* Create a branch to implement a single feature from master within the DROID repository or 
+* Create a fork in your own space and do the implementation
+* Once the implementation is finished, open A PR and get someone to review it
+* Reviewers, once happy with the implementation may merge the changes into master
 
 # Definition of Done
 
