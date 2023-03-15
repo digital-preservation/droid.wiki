@@ -16,7 +16,7 @@ and are labelled on what our priorities are for the upcoming future ( [HIGH](htt
 
 when you submit a new PR for review, please ensure
 - **acceptance tests are provided if needed**
-- build is successful on Travis and Appveyor (mvn clean install on all supported JDKs)
+- build is successful on Github actions (mvn clean install on all supported JDKs)
 - documentation is up to date 
 * * github readme for common features
 * * wiki for developer guidance, process release, etc
