@@ -11,8 +11,18 @@ and are labelled on what our priorities are for the upcoming future ( [HIGH](htt
 
 - We organise our work in [GitHub Kanban board](https://github.com/digital-preservation/droid/projects)
 
+# Making use of branches
+We keep master branch up to date with the latest changes. At times, there is a need to release patches on an existing release. Sometimes it is not needed to do a full release including all the ongoing development, and other times, it may be quicker to fix a security issue using a patch on existing release. To be able to achieve that, we keep 2 main branches 
+* master branch represents the latest code including any ongoing developments 
+* Patch 6.6.x branch can be used as a main branch for any small increments over the latest main release version (6.6.0)
+* When working on a feature, we consciously make a decision whether something should be developed against a patch branch or master
+* Everything that is merged into patch master (6.6.x branch) is also subsequently merged to master however
+* Any development which may have a breaking change or otherwise deemed not fit for a patch is merged to master. such a change is NOT merged to patch.
+* Eventually, when a release happens from the master, the patch branch of previous version will be discarded (e.g. when 6.7 will be released, there won't be any further 6.6.x releases) 
+
+
 # Implementation
-* Create a branch to implement a single feature from master within the DROID repository or 
+* Create a feature branch to implement a single feature as per the branching strategy (either from master or patch main) within the DROID repository or 
 * Create a fork in your own space and do the implementation
 * Once the implementation is finished, open A PR and get someone to review it
 * Reviewers, once happy with the implementation may merge the changes into master
