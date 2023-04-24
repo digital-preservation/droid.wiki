@@ -84,8 +84,9 @@ public class FileFormatIdentifier {
 
 An example output from the above code is given below:
 ```
-Filename: Acrobat PDF 1.4 - Portable Document Format
+Format Name: Acrobat PDF 1.4 - Portable Document Format
 Puid: fmt/18
 Identification Method: Signature
 Extension: pdf
+Extension Mismatch: false
 ```
