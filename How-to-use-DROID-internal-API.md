@@ -14,7 +14,7 @@ For Maven, this can be done by including the following snippet into `pom.xml`:
     <dependency>
         <groupId>uk.gov.nationalarchives</groupId>
         <artifactId>droid-api</artifactId>
-        <version>6.6.0</version>
+        <version>6.6.2</version>
     </dependency>
 </dependencies>
 ```
