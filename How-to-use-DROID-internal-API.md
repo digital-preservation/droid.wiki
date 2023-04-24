@@ -46,10 +46,11 @@ We can print the results or use them for further processing. Here we are printin
 
 ```java
 for (ApiResult result : results) {
-    System.out.println("Filename: " + result.getName());
+    System.out.println("Format Name: " + result.getName());
     System.out.println("Puid: " + result.getPuid());
     System.out.println("Identification Method: " + result.getMethod().getMethod());
     System.out.println("Extension: " + result.getExtension());
+    System.out.println("Extension Mismatch: " + result.isFileExtensionMismatch());
 }
 ```
 
@@ -75,6 +76,7 @@ public class FileFormatIdentifier {
             System.out.println("Puid: " + result.getPuid());
             System.out.println("Identification Method: " + result.getMethod().getMethod());
             System.out.println("Extension: " + result.getExtension());
+            System.out.println("Extension Mismatch: " + result.isFileExtensionMismatch());
         }
     }
 }
