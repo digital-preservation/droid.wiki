@@ -14,7 +14,7 @@ For Maven, this can be done by including the following snippet into `pom.xml`:
     <dependency>
         <groupId>uk.gov.nationalarchives</groupId>
         <artifactId>droid-api</artifactId>
-        <version>6.6.2</version>
+        <version>6.7.0</version>
     </dependency>
 </dependencies>
 ```
@@ -32,8 +32,8 @@ We need to create an instance of DroidAPI to be used for the format identificati
 
 ```java
 DroidAPI api = DroidAPI.getInstance(
-            Paths.get("/home/signatures/binary/DROID_SignatureFile_V109.xml"),
-            Paths.get("/home/signatures/container/container-signature-20221102.xml")
+            Paths.get("/home/signatures/binary/DROID_SignatureFile_V112.xml"),
+            Paths.get("/home/signatures/container/container-signature-20230510.xml")
         );
 ```
 Once we have the instance of `DroidAPI`, we can submit our file that needs to be identified. This can be done using the `submit` method on the API. This method returns a List of `ApiResult`
