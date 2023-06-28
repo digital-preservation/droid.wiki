@@ -67,8 +67,8 @@ import java.util.List;
 public class FileFormatIdentifier {
     public static void main(String args[]) throws IOException, SignatureParseException{
         DroidAPI api = DroidAPI.getInstance(
-                Paths.get("/home/signatures/binary/DROID_SignatureFile_V109.xml"),
-                Paths.get("/home/signatures/container/container-signature-20221102.xml")
+                Paths.get("/home/signatures/binary/DROID_SignatureFile_V112.xml"),
+                Paths.get("/home/signatures/container/container-signature-20230510.xml")
         );
         List<ApiResult> results = api.submit(Paths.get("/home/files/for/identification/northern_lights.pdf"));
         for (ApiResult result : results) {
