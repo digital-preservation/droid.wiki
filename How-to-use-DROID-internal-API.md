@@ -72,7 +72,7 @@ public class FileFormatIdentifier {
         );
         List<ApiResult> results = api.submit(Paths.get("/home/files/for/identification/northern_lights.pdf"));
         for (ApiResult result : results) {
-            System.out.println("Filename: " + result.getName());
+            System.out.println("Format Name: " + result.getName());
             System.out.println("Puid: " + result.getPuid());
             System.out.println("Identification Method: " + result.getMethod().getMethod());
             System.out.println("Extension: " + result.getExtension());
