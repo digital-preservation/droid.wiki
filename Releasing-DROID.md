@@ -27,6 +27,8 @@ This details the steps required to release DROID.
 
 5. _git commit -a && git push_
 
+## Update the bundled JRE to latest release of the same version
+
 ## Create release note
 here are the tool and configuration used to create the release note:
 
