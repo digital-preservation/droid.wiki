@@ -144,7 +144,14 @@ You then need to modify your Maven settings file (i.e. ~/.m2/settings.xml) to co
 3. Your release artifacts will now be in the appropriate _target_ folders and a copy will have been pushed to then Maven Central Staging repository.
 
 ## Publish to Maven Central
-1. To release the artifacts to Maven Central from the staging repository, simply follow the instructions in section _8a. Release It_, here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)
+~~1. To release the artifacts to Maven Central from the staging repository, simply follow the instructions in section _8a. Release It_, here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt)~~
+1. To release your artifacts, open your favorite browser and go to Nexus UI with address: [https://oss.sonatype.org](https://oss.sonatype.org)
+2. Login to Nexus UI
+3. Go to the Staging repositories page
+4. There should be a repository with the recent upload of artifacts, Click "Close" to close the repository
+5. If it is closed successfully and all rules are met, you will see a "Release" button on the toolbar
+6. Click the "Release" button to release the artifacts to maven central 
 
+If there is an error when closing the repository, (e.g. a rule violation), you will have to "Drop" the repository, address the issue and redo the steps
 ## Update the github website 
 1. The [github website](http://digital-preservation.github.io/droid/) is created from the contents of a branch called `gh-pages`. Once a new release has taken place, this branch should be updated to reflect the latest changes so that the github website is kept up to date.
