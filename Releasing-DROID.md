@@ -91,13 +91,18 @@ The build might take some time (like 1h30) while running the dependency check as
 
 ## Configure Maven to Release to Maven Central
 
-### Setup account on Maven Central
+### Setup account on Maven Central 
+
 To publish to Maven Central you should follow steps 1 through 5 from here: [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
 
 You will have to
 - create a JIRA account with your nationalarchives email address if you have
 - create a ticket to request access to nationalarchives repository (like I did [here](https://issues.sonatype.org/browse/OSSRH-57149))
 - get a colleague who is already registered to confirm your request on the JIRA ticket, if this is not done within 5 days, the ticket is automatically closed
+
+**NOTE**: As of Droid 6.7.0, We release using a central maven account for The National Archives. You should use that account instead of your own personal account to release any artifacts to maven central.
+
+
 
 ### Setup GPG key
 to create a gpg key if you don't have one already, see [https://central.sonatype.org/pages/working-with-pgp-signatures.html](https://central.sonatype.org/pages/working-with-pgp-signatures.html). The associated password will be requested when performing the release with maven.
