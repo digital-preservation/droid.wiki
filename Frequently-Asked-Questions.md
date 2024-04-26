@@ -7,4 +7,5 @@ Droid does not need active internet connection for identification, however Droid
 ### Question: Does Droid collect any user data before installation or during usage (Personal details, Credit card info, etc.)?
 **Answer**: 
 Droid is an open source tool which does not require you to provide any personal details or credit card information to use. As a result we do not ask for any of this information for download or use of Droid
+![image](https://github.com/digital-preservation/droid/assets/4743002/aee71845-8136-4c14-8203-636d2f3bc2d6)
 
