@@ -7,5 +7,12 @@ Droid does not need active internet connection for identification, however Droid
 ### Question: Does Droid collect any user data before installation or during usage (Personal details, Credit card info, etc.)?
 **Answer**: 
 Droid is an open source tool which does not require you to provide any personal details or credit card information to use. As a result we do not ask for any of this information for download or use of Droid
+
+---
+
+### Question: How can I find the log files generated from Droid? 
+**Answer**: 
+As of v6.7.0, Droid has a dialog box showing few details about the application. You can launch this dialog from the menu `Help -> About Droid`. This dialog shows the location of where the log files are available on the system. There is a button next to it, clicking this button opens the location in the default file system browser on the computer.
+
 ![image](https://github.com/digital-preservation/droid/assets/4743002/aee71845-8136-4c14-8203-636d2f3bc2d6)
 
