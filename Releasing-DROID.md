@@ -156,7 +156,7 @@ If there is an error when closing the repository, (e.g. a rule violation), you w
 ## Update the github website 
 1. The [github website](http://digital-preservation.github.io/droid/) is created from the contents of a branch called `gh-pages`. Once a new release has taken place, this branch should be updated to reflect the latest changes so that the github website is kept up to date.
 
-update documentation at following places:
-https://www.nationalarchives.gov.uk/documents/information-management/droid-user-guide.pdf
-https://www.nationalarchives.gov.uk/information-management/manage-information/policy-process/digital-continuity/file-profiling-tool-droid/
+## update documentation at following places:
+1. https://www.nationalarchives.gov.uk/documents/information-management/droid-user-guide.pdf
+2. https://www.nationalarchives.gov.uk/information-management/manage-information/policy-process/digital-continuity/file-profiling-tool-droid/
 
