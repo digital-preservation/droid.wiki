@@ -16,3 +16,9 @@ As of v6.7.0, Droid has a dialog box showing few details about the application. 
 
 ![image](https://github.com/digital-preservation/droid/assets/4743002/aee71845-8136-4c14-8203-636d2f3bc2d6)
 
+### Question: Is it possible to generate hashes using CLI without changing the global preferences
+**Answer**: 
+You can override one or more global properties on the CLI using the appropriate parameter. As a result, if you wish to generate a checksum using SHA256 algorithm, you could simply use a command as follows:
+```
+./droid.sh -Pr "profile.generateHash=true" "profile.hashAlgorithm=sha256" -a <path to the file to be identified> -p <path to the generated profile>
+```
