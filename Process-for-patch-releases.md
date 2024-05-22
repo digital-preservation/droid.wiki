@@ -9,7 +9,7 @@ Following picture depicts the process for patch creation and release over an exi
 
 ### Situation: We have shipped a major release of DROID (e.g. `v6.6.0`) and a bug is found which we need to patch. There are no additional commits in master since the release.
 
-This is a simple situation where an incremental release or patch can be simply shipped from the master branch after applying the by doing the bugfix in master 
+This is a simple situation where an incremental release or patch can be simply shipped from the master branch after applying the bugfix in master 
 
 ### Situation: We have shipped a major release of DROID (e.g. `v6.6.0`), there are changes made to master since the release and a bug is found which we need to patch. 
 
@@ -37,6 +37,6 @@ Whenever we release droid, there is a tag created in github repository. Create a
 If another patch is needed at a future date, the patch master can be used as it is. It is possible that the patch master may have old dependencies which could fail the build as and when vulnerability database is updated. If you face this, please update the dependencies accordingly but no other code change should go in this branch.
 If and when a new major release has been released from the master (e.g. `v6.7.0`) the patch master (`patch-6.6.x`) can be deleted.
 
-All along this timeline, we assume that new features, improvements etc are continually being added to the master, none of which should make their way into the patch branch, please do not merge master into the patch branch ever!!
+All along this timeline, we assume that new features, improvements etc are continually being added to the master, none of which should make their way into the patch branch. Please do not merge master into the patch branch ever!!
 
  
