@@ -1,0 +1,134 @@
+### Background: 
+
+Droid 6.8.0 has an ability to export the profile data using pre-created templates that can be setup to export the data as per requirements of any downstream processes. 
+
+### Features:
+
+The current syntax for the export template is referred to as version 1.0. This version of the export template, when exporting the data,  gives better control for the following
+
+* Ordering the columns within the CSV as desired
+* Changing the header of a column 
+* Adding columns with constant string values
+* Converting the data from an underlying column to uppercase or lowercase 
+
+### Syntax: 
+Syntactically, the export template is simple to define. The details for defining various customisations are explained below. 
+<ul>
+<li>
+<b>version line</b>: The very first line of the Export Template defines the version number.  For now it simply needs to be version 1.0
+</li>
+
+<li>
+<b>Modifying a header</b>: If you intend to use a different column header instead of one of the well-known column names used by Droid, you can do so by defining a line such as  Identifier: $ID  this instruction changes the header of the ID column to be “Identifier”
+</li>
+
+<li>
+<b>Adding a column</b>: If you need to add a blank column to the export, it can be done by defining it with a header without any data. e.g. If you want to add a column named “ProcessDate”, but the date is actually populated using some other method later in the workflow, you can define a line in the template as  </li><code>ProcessDate:  </code>
+
+<li>
+<b>Adding a column and populating it with some value</b>: If you need to add a column to the export and populate it with some value, it can be done by defining it with a header and the value in double quotes. e.g. If you want to add a column named “Submitter” and populate it with a value of “Librarian”, you can define a line in the template as  Submitter: "Librarian"  Please note that the value is enclosed in double quotes.
+</li>
+
+<li>
+<b>Modifying a header and data</b>: If you intend to use same or different column header and want to modify the data that is populated from the profile results, you can do so by defining a modifier line such as:  Path: LCASE($FILE_PATH) This line will export the value of FILE_PATH in lowercase.
+
+Please note: In version 1.0 the only supported modifications are conversion to uppercase or lowercase. Please also note that the LCASE or UCASE modifiers can only be used with the profile columns. These modifications are not supported on custom columns. 
+</li>
+
+<li>
+<b>Order of the columns</b>:
+
+When using an Export Template, Droid exports only those columns which appear in the template and in the the same order as they appear in the template. This gives you the control over ordering of columns in the export file. 
+</li>
+</ul>
+
+### Putting it all together:
+
+Consider the following template 
+```
+version 1.0
+Identifier: $ID
+Name: $NAME
+LowerName: LCASE($NAME)
+Language: "Simplified English"
+Submitter: "Government Dept."
+Background: 
+FormatName: $FORMAT_NAME
+FormatVersion: $FORMAT_VERSION
+Export Tool:
+```
+
+It indicates the following:  
+
+* The version of the template is 1.0
+
+* The desired order of columns in the export file is:  Identifier, Name, LowerName, Language, Submitter, Background, FormatName, FormatVersion, Export Tool
+
+* Identifier, Name, FormatName and FormatVersion columns are populated with data from the ID, NAME, FORMAT_NAME and FORMAT_VERSION column respectively
+
+* LowerName column is populated with the data from NAME column after converting it to lower case.
+
+* Language and Submitter columns are populated with the string values of "Simplified English" and "Government Dept." respectively
+
+* Background and Export Tool columns are left blank.
+
+The potential output, depending on actual data, may appear as :
+
+<table>
+<tr>
+<th>Identifier</th>
+<th>Name</th>
+<th>LowerName</th>
+<th>Language</th>
+<th>Submitter</th>
+<th>Background</th>
+<th>FormatName</th>
+<th>FormatVersion</th>
+<th>Export Tool</th>
+</tr>
+<tr>
+<td>2</td>
+<td>GP-led-sites-may21.csv</td>
+<td>gp-led-sites-may21.csv</td>
+<td>Simplified English</td>
+<td>Government Dept.</td>
+<td> </td>
+<td>Comma Separated Values</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hospital-Hubs-may21.csv</td>
+<td>hospital-hubs-may21.csv</td>
+<td>Simplified English</td>
+<td>Government Dept.</td>
+<td> </td>
+<td>Comma Separated Values</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>4</td>
+<td>Pharmacies-May21.csv</td>
+<td>pharmacies-may21.csv</td>
+<td>Simplified English</td>
+<td>Government Dept.</td>
+<td> </td>
+<td>Comma Separated Values</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>5</td>
+<td>All-Sites.xlsx</td>
+<td>all-sites.xlsx</td>
+<td>Simplified English</td>
+<td>Government Dept.</td>
+<td></td>
+<td>Microsoft Excel for Windows</td>
+<td>2007 onwards</td>
+<td> </td>
+</tr>
+</table>
+
