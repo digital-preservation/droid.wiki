@@ -210,3 +210,12 @@ The potential output, depending on actual data, may appear as :
 <td>The version of the format the resource was identified as</td>
 </tr>
 </table>
+
+---
+
+**Appendix B**: Data modification operations supported as of Droid v6.8.0
+
+Droid 6.8.0 supports only two data modification operations. Both of these operations are useful to change the case of string data from the results. These 2 operations are 
+* LCASE - converts data in the field to lowercase 
+* UCASE - converts data in the field to uppercase
+
