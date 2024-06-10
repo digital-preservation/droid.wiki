@@ -132,3 +132,81 @@ The potential output, depending on actual data, may appear as :
 </tr>
 </table>
 
+-----
+
+
+**Appendix A**: Table showing all the data column names from Droid results that can be used with Export Template
+<table>
+<tr>
+<td>ID</td>
+<td>A unique id for each resource identified.</td>
+</tr>
+<tr>
+<td>PARENT_ID</td>
+<td>The id of the parent resource</td>
+</tr>
+<tr>
+<td>URI</td>
+<td>A URI for the resource, including locations inside archive files.</td>
+</tr>
+<tr>
+<td>FILE_PATH</td>
+<td>The path to the resource in the file system</td>
+</tr>
+<tr>
+<td>NAME</td>
+<td>The name of the resource</td>
+</tr>
+<tr>
+<td>METHOD</td>
+<td>The method used to identify the resource.</td>
+</tr>
+<tr>
+<td>STATUS</td>
+<td>The identification status of the resource.</td>
+</tr>
+<tr>
+<td>SIZE</td>
+<td>The size in bytes of the resource.</td>
+</tr>
+<tr>
+<td>TYPE</td>
+<td>The type of the resource</td>
+</tr>
+<tr>
+<td>EXT</td>
+<td>The file extension of the resource</td>
+</tr>
+<tr>
+<td>LAST_MODIFIED</td>
+<td>The last modified date/time of the resource.</td>
+</tr>
+<tr>
+<td>EXTENSION_MISMATCH</td>
+<td>Whether there is a mismatch between the extension of the resource and its identification by signature</td>
+</tr>
+<tr>
+<td>HASH</td>
+<td>The hash value of the resource.</td>
+</tr>
+<tr>
+<td>FORMAT_COUNT</td>
+<td>The number of identifications made to the resource.</td>
+</tr>
+<tr>
+<td>PUID</td>
+<td>The PRONOM Unique Identifier of the resource, which identifies the format</td>
+</tr>
+<tr>
+<td>MIME_TYPE</td>
+<td>The mime type of the resource where known.</td>
+</tr>
+<tr>
+<td>FORMAT_NAME</td>
+<td>The name of the format the resource was identified as</td>
+</tr>
+<tr>
+<td>FORMAT_VERSION</td>
+<td>The version of the format the resource was identified as</td>
+</tr>
+</table>
