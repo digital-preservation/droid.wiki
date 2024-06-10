@@ -190,8 +190,12 @@ The potential output, depending on actual data, may appear as :
 <td>The hash value of the resource.</td>
 </tr>
 <tr>
+<td>FORMAT_COUNT</td>
+<td>The hash value of the resource.</td>
+</tr>
+<tr>
 <td>PUID</td>
-<td>The PRONOM Unique Identifier of the resource, which identifies the format</td>
+<td>The number of identifications made to the resource.</td>
 </tr>
 <tr>
 <td>MIME_TYPE</td>
