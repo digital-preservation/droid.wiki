@@ -1,6 +1,6 @@
 ### Question: Does droid need active internet connection to successfully identify formats of files
 **Answer**:
-Droid does not need active internet connection for identification, however Droid uses the signature database from [Pronom](https://www.nationalarchives.gov.uk/PRONOM/). Droid checks to see if there is a newer version of he signatures available, if it is, Droid updates its own copy with the latest version. For this update to work, Droid needs an internet connection. Droid ships with the latest signature files available at the time of release. If there is no active internet connection, Droid makes use of the signature file(s) that are already present.
+Droid does not need active internet connection for identification, however Droid uses the signature database from [Pronom](https://www.nationalarchives.gov.uk/PRONOM/). Droid checks to see if there is a newer version of the signatures available, if it is, Droid updates its own copy with the latest version. For this update to work, Droid needs an internet connection. Droid ships with the latest signature files available at the time of release. If there is no active internet connection, Droid makes use of the signature file(s) that are already present.
 
 ---
 
