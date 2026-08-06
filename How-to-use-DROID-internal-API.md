@@ -1,6 +1,9 @@
-==== DEPRECATED ======
-This page is identified for removal as the information on this page is now obsolete. It is kept here for reference and it will be deleted in near future
-======================
+### ==== DEPRECATED ======
+
+### This page is identified for removal as the information on this page is now obsolete. It is kept here for reference and it will be deleted in near future
+
+### ======================
+
 
 ## DROID Internal API
 
