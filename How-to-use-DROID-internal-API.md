@@ -1,3 +1,7 @@
+==== DEPRECATED ======
+This page is identified for removal as the information on this page is now obsolete. It is kept here for reference and it will be deleted in near future
+======================
+
 ## DROID Internal API
 
 NOTE: **This API has been developed for internal use at The National Archives** and it may change as we release newer versions of DROID. Future releases of this API are not guaranteed to be backwards compatible.
